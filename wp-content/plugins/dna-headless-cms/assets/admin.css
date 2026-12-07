@@ -1,0 +1,55 @@
+.dna-cms-table th {
+	width: 180px;
+	vertical-align: top;
+	padding-top: 14px;
+}
+
+.dna-media-preview img {
+	max-width: 140px;
+	max-height: 140px;
+	display: block;
+	margin-bottom: 8px;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 2px;
+	background: #fff;
+}
+
+.dna-field-row {
+	display: grid;
+	grid-template-columns: 1.2fr 1.2fr 1fr 1.5fr auto;
+	gap: 10px;
+	align-items: end;
+	padding: 12px;
+	margin-bottom: 10px;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+}
+
+.dna-field-row label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 4px;
+	font-size: 12px;
+}
+
+.dna-field-row input,
+.dna-field-row select {
+	width: 100%;
+}
+
+.dna-location-targets {
+	margin-top: 12px;
+	padding: 12px;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	max-height: 220px;
+	overflow-y: auto;
+}
+
+.dna-location-targets label {
+	display: block;
+	margin-bottom: 6px;
+}

@@ -1,0 +1,37 @@
+[06-Dec-2026 21:25:24 UTC] Automatic updates starting...
+[06-Dec-2026 21:25:26 UTC] Automatic updates complete.
+[06-Dec-2026 21:47:44 UTC] PHP Notice:  _wp_register_default_icons(): Core icon collection manifest is missing or unreadable. in D:\projects\xampp\htdocs\cms\wp-includes\functions.php on line 6260
+[06-Dec-2026 21:47:59 UTC] PHP Notice:  _wp_register_default_icons(): Core icon collection manifest is missing or unreadable. in D:\projects\xampp\htdocs\cms\wp-includes\functions.php on line 6260
+[06-Dec-2026 21:49:13 UTC] PHP Notice:  _wp_register_default_icons(): Core icon collection manifest is missing or unreadable. in D:\projects\xampp\htdocs\cms\wp-includes\functions.php on line 6260
+[06-Dec-2026 21:49:26 UTC] PHP Notice:  _wp_register_default_icons(): Core icon collection manifest is missing or unreadable. in D:\projects\xampp\htdocs\cms\wp-includes\functions.php on line 6260
+[06-Dec-2026 21:54:53 UTC] PHP Notice:  _wp_register_default_icons(): Core icon collection manifest is missing or unreadable. in D:\projects\xampp\htdocs\cms\wp-includes\functions.php on line 6260
+[06-Dec-2026 21:54:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function YoastSEO() in Command line code:1
+Stack trace:
+#0 {main}
+  thrown in Command line code on line 1
+[06-Dec-2026 21:57:25 UTC] Automatic updates starting...
+[06-Dec-2026 21:57:25 UTC] Automatic updates complete.
+[07-Dec-2026 07:17:01 UTC] PHP Notice:  _wp_register_default_icons(): Core icon collection manifest is missing or unreadable. in D:\projects\xampp\htdocs\cms\wp-includes\functions.php on line 6260
+[07-Dec-2026 07:17:15 UTC] PHP Notice:  _wp_register_default_icons(): Core icon collection manifest is missing or unreadable. in D:\projects\xampp\htdocs\cms\wp-includes\functions.php on line 6260
+[07-Dec-2026 07:21:13 UTC] PHP Notice:  _wp_register_default_icons(): Core icon collection manifest is missing or unreadable. in D:\projects\xampp\htdocs\cms\wp-includes\functions.php on line 6260
+[07-Dec-2026 07:32:24 UTC] PHP Notice:  _wp_register_default_icons(): Core icon collection manifest is missing or unreadable. in D:\projects\xampp\htdocs\cms\wp-includes\functions.php on line 6260
+[07-Dec-2026 07:32:24 UTC] PHP Fatal error:  Uncaught Error: Object of class WP_REST_Request could not be converted to string in D:\projects\xampp\htdocs\cms\wp-content\plugins\dna-headless-cms\includes\class-dna-rest-api.php:126
+Stack trace:
+#0 D:\projects\xampp\htdocs\cms\wp-content\plugins\dna-headless-cms\includes\class-dna-rest-api.php(113): DNA_CMS_REST_API::get_collection('post', Object(WP_REST_Request))
+#1 D:\projects\xampp\htdocs\cms\wp-includes\rest-api\class-wp-rest-server.php(1293): DNA_CMS_REST_API::get_posts(Object(WP_REST_Request))
+#2 D:\projects\xampp\htdocs\cms\wp-includes\rest-api\class-wp-rest-server.php(1126): WP_REST_Server->respond_to_request(Object(WP_REST_Request), '/cms/v1/posts', Array, NULL)
+#3 D:\projects\xampp\htdocs\cms\wp-includes\rest-api.php(619): WP_REST_Server->dispatch(Object(WP_REST_Request))
+#4 Command line code(1): rest_do_request(Object(WP_REST_Request))
+#5 {main}
+  thrown in D:\projects\xampp\htdocs\cms\wp-content\plugins\dna-headless-cms\includes\class-dna-rest-api.php on line 126
+[07-Dec-2026 07:33:08 UTC] PHP Notice:  _wp_register_default_icons(): Core icon collection manifest is missing or unreadable. in D:\projects\xampp\htdocs\cms\wp-includes\functions.php on line 6260
+[07-Dec-2026 07:33:08 UTC] PHP Fatal error:  Uncaught Error: Object of class WP_REST_Request could not be converted to string in D:\projects\xampp\htdocs\cms\wp-content\plugins\dna-headless-cms\includes\class-dna-rest-api.php:126
+Stack trace:
+#0 D:\projects\xampp\htdocs\cms\wp-content\plugins\dna-headless-cms\includes\class-dna-rest-api.php(113): DNA_CMS_REST_API::get_collection('post', Object(WP_REST_Request))
+#1 D:\projects\xampp\htdocs\cms\wp-includes\rest-api\class-wp-rest-server.php(1293): DNA_CMS_REST_API::get_posts(Object(WP_REST_Request))
+#2 D:\projects\xampp\htdocs\cms\wp-includes\rest-api\class-wp-rest-server.php(1126): WP_REST_Server->respond_to_request(Object(WP_REST_Request), '/cms/v1/posts', Array, NULL)
+#3 D:\projects\xampp\htdocs\cms\wp-includes\rest-api.php(619): WP_REST_Server->dispatch(Object(WP_REST_Request))
+#4 Command line code(1): rest_do_request(Object(WP_REST_Request))
+#5 {main}
+  thrown in D:\projects\xampp\htdocs\cms\wp-content\plugins\dna-headless-cms\includes\class-dna-rest-api.php on line 126
+[07-Dec-2026 07:33:23 UTC] PHP Notice:  _wp_register_default_icons(): Core icon collection manifest is missing or unreadable. in D:\projects\xampp\htdocs\cms\wp-includes\functions.php on line 6260
